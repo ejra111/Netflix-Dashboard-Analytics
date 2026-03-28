@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Environment variables
+.env
+
+# Streamlit config
+.streamlit/
+
+# Dataset (biar repo ringan)
+data/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
